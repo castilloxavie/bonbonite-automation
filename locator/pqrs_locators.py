@@ -1,0 +1,13 @@
+class PqrsLocators:
+    STORE_SELECT = "span.select2-selection__rendered[title='Selecciona un punto de venta']"
+    DATE_INPUT = "input[name='text-2']"
+    FULL_NAME = "input[name='name-1']"
+    ADDRESS = "input[name='address-1-street_address']"
+    DOCUMENT_TYPE_SELECTED = "span.select2-selection__rendered[title='Selecciona el tipo de documento']"
+    DOCUMENT_NUMBER = "input[name='text-1']"
+    PHONE = "input[name='phone-1']"
+    EMAIL = "input[name='email-1']"
+    REQUEST_TYPE_SELECT = "span.select2-selection.select2-selection--single"
+    DESCRIPTION = "textarea[name='textarea-1']"
+    TERMS_CHECKBOX = ".forminator-checkbox-box"
+    SUBMIT_BUTTON = "button.forminator-button-submit"

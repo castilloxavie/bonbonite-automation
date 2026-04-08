@@ -1,0 +1,10 @@
+class AccountLocators:
+    USER_MENU = "#user-icon-wrap"
+    EDIT_ACCOUNT_LINK = "nav[aria-label='Páginas de cuenta'] a[href*='edit-account']"
+    UPDATE_INFO_BUTTON = "button.update-info-btn.border-black.w-fit"
+    FIRST_NAME = "input[name='first_name']"
+    LAST_NAME = "input[name='last_name']"
+    BIRTH_DATE = "input[name='birth_date']"
+    AUX_EMAIL = "input[name='aux_email']"
+    GENDER = "select[name='gender']"
+    SAVE_BUTTON = "button.save-info-btn.border-black.w-fit"

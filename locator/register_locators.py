@@ -1,0 +1,10 @@
+class RegisterLocators:
+    OPEN_REGISTER = "#show_register"
+    DOCUMENT = "#reg_username"
+    FIRST_NAME = "#first_name"
+    LAST_NAME = "#last_name"
+    EMAIL = "#reg_email"
+    PASSWORD = "#reg_password"
+    CONFIRM_PASSWORD = "#reg_password2"
+    ACCEPT_TERMS = "text=Autorizo el tratamiento"
+    SUBMIT_BUTTON = "button[name='register']"
